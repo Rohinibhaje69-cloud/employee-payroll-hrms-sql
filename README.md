@@ -12,8 +12,6 @@ In any company, HR needs to manage:
 - How much tax, PF and bonus will be applied?
 - What will be their final Net Salary?
 
-This project answers all of these questions using SQL only.
-
 ---
 
 ## Database Design - 11 Tables
@@ -31,13 +29,6 @@ This project answers all of these questions using SQL only.
 | payroll | Final Monthly Payroll - Gross, Tax, Deductions, Net Salary | 10,000 |
 | salary_history | Salary change history | 5,000 |
 | holidays | Company Holidays List | 15 |
-
-**Relationships:**
-- `employees.department_id` -> `departments.department_id`
-- `employees.designation_id` -> `designations.designation_id`
-- `payroll.employee_id` -> `employees.employee_id`
-- `attendance.employee_id` -> `employees.employee_id`
-- `salary_structure.designation_id` -> `designations.designation_id`
 
 ---
 
